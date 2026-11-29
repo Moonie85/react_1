@@ -1,0 +1,11 @@
+﻿.fibonacci-widget h2 {
+    border-bottom-color: #27ae60; /* зелёная полоска */
+}
+
+.fibonacci-widget button {
+    background-color: #27ae60;
+}
+
+    .fibonacci-widget button:hover {
+        background-color: #229954;
+    }

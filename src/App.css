@@ -36,3 +36,95 @@
     transform: rotate(360deg);
   }
 }
+
+.App h1 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 24px;
+    color: #111827;
+}
+
+/* Основа для всех карточек */
+.widget,
+.math-card {
+    max-width: 480px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    text-align: left;
+}
+
+    /* Заголовки */
+    .widget h2,
+    .math-card h2 {
+        margin-top: 0;
+        margin-bottom: 12px;
+        padding-bottom: 8px;
+        font-size: 18px;
+        color: #111827;
+        border-bottom: 2px solid #374151;
+    }
+
+/* Описание */
+.description {
+    margin-top: -6px;
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* Поля и кнопки */
+.input-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Ввод */
+.widget input,
+.math-card input {
+    flex: 1;
+    min-width: 150px;
+    padding: 8px 12px;
+    font-size: 14px;
+    color: #111827;
+    background-color: #f9fafb;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    outline: none;
+}
+
+/* Кнопка */
+.widget button,
+.math-card button {
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: #374151;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Результат */
+.result,
+.result-text {
+    margin-top: 15px;
+    margin-bottom: 0;
+    padding: 10px 12px;
+    font-size: 15px;
+    color: #111827;
+    background-color: #f3f4f6;
+    border-left: 3px solid #374151;
+    word-break: break-word;
+}
+
+/* Для ошибки */
+.error {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #b91c1c;
+}
