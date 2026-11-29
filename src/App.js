@@ -3,9 +3,11 @@ import Header from './components/Header';
 import Nav from './components/Nav';
 import Main from './components/Main';
 import Footer from './components/Footer';
-import Factorial from './components/Factorial';
-import Fibonacci from './components/Fibonacci';
-import Power from './components/Power';
+// import Factorial from './components/Factorial';
+// import Fibonacci from './components/Fibonacci';
+// import Power from './components/Power';
+
+import data from './db.json';
 
 function App()
 {
@@ -17,15 +19,17 @@ function App()
         "О компании":   "/about",
         "Контакты"  :   "/contacts",
     }
+    let db = data.people;
+
     return (
         <div className="App">
             <Header />
             <Nav menu={menu} />
-            <Main />
-            <h1> Математический калькулятор:</h1>
+            <Main db={ db } />
+            {/* <h1> Математический калькулятор:</h1>
             <Factorial />
             <Fibonacci />
-            <Power />
+            <Power /> */}
             
             <Footer />
         </div>
